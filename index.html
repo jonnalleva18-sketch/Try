@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grease & Shine All Purpose Degreaser</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f0c1a,#1b1230);
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(20,16,40,0.7);
+backdrop-filter:blur(15px);
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+header img{
+height:45px;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#c084ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+background:url("images/hero.jpg") center/cover no-repeat;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:55px;
+background:linear-gradient(to right,#b57cff,#e9d5ff);
+-webkit-background-clip:text;
+color:transparent;
+animation:fadeIn 2s ease-in-out;
+}
+
+.hero p{
+margin-top:15px;
+color:#ddd;
+}
+
+.btn{
+margin-top:25px;
+padding:14px 35px;
+background:linear-gradient(90deg,#b57cff,#e9d5ff);
+border:none;
+border-radius:50px;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+text-decoration:none;
+display:inline-block;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:36px;
+margin-bottom:40px;
+color:#c084ff;
+}
+
+.glass{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+box-shadow:0 0 40px rgba(181,124,255,0.15);
+margin-bottom:30px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.product-card{
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+padding:20px;
+text-align:center;
+backdrop-filter:blur(12px);
+transition:0.4s;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(192,132,255,0.4);
+}
+
+.product-card img{
+width:100%;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.price{
+color:#e9d5ff;
+font-weight:bold;
+margin-top:10px;
+}
+
+.beforeafter img{
+width:100%;
+border-radius:20px;
+}
+
+footer{
+background:#0f0c1a;
+padding:40px 10%;
+text-align:center;
+color:#aaa;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:34px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<img src="images/logo.png"> <!-- PASTE YOUR LOGO -->
+<nav>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#executive">Executive</a>
+<a href="#organization">Organization</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Grease & Shine</h1>
+<p>Soo Good Soo Clean</p>
+<a href="https://www.facebook.com/profile.php?id=61583977793188" class="btn" target="_blank">Order Now</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<div class="glass">
+Grease & Shine All Purpose Degreaser aims to provide a high-quality, reliable, and affordable cleaning solution across all barangays of San Pablo City and nearby areas...
+</div>
+</section>
+
+<section id="products">
+<h2 class="section-title">Our Products</h2>
+
+<div class="products">
+
+<div class="product-card">
+<img src="images/water.jpg"> <!-- WATER BASED IMAGE -->
+<h3>Water-Based Degreaser</h3>
+<p>Eco-Friendly • Safe • Multipurpose</p>
+<div class="price">55ml - ₱49 | 110ml - ₱69 | 150ml - ₱89</div>
+</div>
+
+<div class="product-card">
+<img src="images/solvent.jpg"> <!-- SOLVENT IMAGE -->
+<h3>Solvent-Based Degreaser</h3>
+<p>Heavy-Duty • Industrial Strength</p>
+<div class="price">Refill 1L - ₱119 | Gallon - ₱399</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Before & After</h2>
+<div class="beforeafter">
+<img src="images/beforeafter.jpg"> <!-- BEFORE AFTER IMAGE -->
+</div>
+</section>
+
+<section id="executive">
+<h2 class="section-title">Executive Summary</h2>
+<div class="glass">
+Within five years, the company aims to become the number one choice in the market...
+</div>
+</section>
+
+<section id="organization">
+<h2 class="section-title">Organization</h2>
+<div class="glass">
+CEO <br>
+Operations Manager <br>
+Sales & Marketing Officer <br>
+Accountant
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="glass">
+📞 09275127170 <br><br>
+📧 greaseandshineallpurposedegreser@gmail.com <br><br>
+📍 Brgy Santiago II, San Pablo City Laguna <br><br>
+<a href="https://www.facebook.com/profile.php?id=61583977793188" class="btn" target="_blank">Visit Facebook Page</a>
+</div>
+</section>
+
+<footer>
+© 2026 Grease & Shine All Purpose Degreaser • Soo Good Soo Clean
+</footer>
+
+</body>
+</html>
